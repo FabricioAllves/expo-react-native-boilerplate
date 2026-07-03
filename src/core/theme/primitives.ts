@@ -1,0 +1,15 @@
+export const palette = {
+  blue500: "#2563EB",
+  green500: "#16A34A",
+  red500: "#DC2626",
+  yellow500: "#CA8A04",
+  white: "#FFFFFF",
+  black: "#0A0A0A",
+  gray50: "#FAFAFA",
+  gray100: "#F5F5F5",
+  gray200: "#E5E5E5",
+  gray400: "#A3A3A3",
+  gray500: "#737373",
+  gray800: "#262626",
+  gray900: "#171717",
+} as const;
